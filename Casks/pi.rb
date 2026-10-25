@@ -1,9 +1,9 @@
 cask "pi" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.20.1"
-  sha256 arm:   "1b264e467c128105ded43e510265e42a7d6eb4183a4fee92886f2614ec93cf6c",
-         intel: "08fd6499d9792f7d0fde9724bf42daed78656e55c6d71c196e4542ed1b12fb3b"
+  version "0.21.0"
+  sha256 arm:   "58bcbca5ccfce546ab725821bcd8f5a561cf1c2065f1bae4b180d33988053e16",
+         intel: "1144476f6bc5f316faf513bbfc71ba1ef5c062c12dd316a85798cef76ff2f432"
 
   url "https://github.com/vastsa/PI-Desktop/releases/download/v#{version}/PI-Desktop-#{version}-#{arch}.dmg"
   name "PI-Desktop"
